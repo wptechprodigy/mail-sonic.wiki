@@ -48,4 +48,42 @@ Just as in subject use imperative, present tense: “change” not “changed”
 http://365git.tumblr.com/post/3308646748/writing-git-commit-messages
 
 http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
-Message Footer
+
+## Message Footer
+
+[(Finishes|Fixes|Delivers) #Jira issue number]
+
+### Message Example
+
+```
+feat(authentication): implement authentication of users
+- implement log in function
+- ensure only valid users can access resources
+[Delivers #INS119]
+```
+
+## Pull Request
+
+### Pull Request Title
+
+The Pull Request title should be named using the following format:
+
+```Task_id e.g(IP-5): Short Task Description```
+
+### Pull Request Description
+
+The description of the PR should contain the following headings and corresponding content in Markdown format.
+
+```
+What does this PR do?
+
+Description of Task to be completed?
+
+How should this be manually tested?
+
+Any background context you want to provide?
+
+(Finishes|Fixes|Delivers) <Link to Jira issue associated with pull request>
+
+Screenshots (if appropriate)
+```
